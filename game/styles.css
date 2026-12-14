@@ -1,0 +1,62 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#07131c;color:#eaf6f2;font-family:Georgia,'Trebuchet MS',system-ui,sans-serif;overflow:hidden}
+#app{width:1280px;height:800px;margin:0 auto;padding:10px 14px;background:radial-gradient(900px 500px at 30% -10%,#16404a,#07131c 65%)}
+#topbar{display:flex;align-items:center;gap:18px;height:52px}
+#brand{font-size:30px;font-weight:900;letter-spacing:3px;color:#ffe9a8;text-shadow:0 2px 0 #7a4b12}
+#brand small{display:block;font-size:12px;letter-spacing:2.5px;color:#9fd8c9;font-weight:700}
+#brand-mark{color:#7ef0c1}
+#mission-box{margin-left:auto;text-align:right}
+#mission-title{display:block;font-size:19px;color:#fff}
+#objective{font-size:14px;color:#ffd166;font-weight:700}
+#round-box{background:#0e2c3a;border:2px solid #2e7d6b;border-radius:12px;padding:7px 14px;font-size:13px;letter-spacing:2px}
+#round-box b{font-size:22px;color:#ffe9a8}
+#turn-rail-wrap{display:flex;align-items:center;gap:10px;height:64px;background:rgba(8,34,44,.88);border:2px solid #256b5c;border-radius:14px;padding:6px 12px;margin-bottom:10px}
+#turn-rail-label{font-size:11px;font-weight:900;letter-spacing:2px;color:#8fe3c3;line-height:1.25;text-align:center}
+#turn-rail{display:flex;gap:7px;flex:1;overflow:hidden}
+.turn-chip{min-width:62px;text-align:center;background:#123c47;border:2px solid #2b6f63;border-radius:10px;padding:3px 2px 4px}
+.turn-chip .face{font-size:20px;line-height:1}
+.turn-chip .nm{font-size:10.5px;font-weight:800;white-space:nowrap}
+.turn-chip .hp{font-size:10px;color:#bfe9d8}
+.turn-chip.enemy{background:#47202b;border-color:#9b3b4d}
+.turn-chip.active{border-color:#ffe066;box-shadow:0 0 0 2px #ffe066,0 0 14px #ffe06688;transform:translateY(-2px)}
+.turn-chip.done{opacity:.38}
+#phase-banner{font-size:17px;font-weight:900;color:#ffe9a8;min-width:150px;text-align:right}
+#stage{display:flex;gap:12px}
+#board-wrap{position:relative;width:816px;height:612px;flex:none}
+#board{display:block;border-radius:14px;box-shadow:0 10px 34px #000c;cursor:pointer}
+#side{flex:1;display:flex;flex-direction:column;gap:9px;min-width:0}
+#unit-card,#forecast-card{background:rgba(9,38,49,.94);border:2px solid #2e7d6b;border-radius:14px;padding:11px 13px}
+#unit-card h2{font-size:23px;color:#fff;line-height:1.05}
+#unit-card .cls{font-size:13px;color:#8fe3c3;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.stat-row{display:flex;gap:7px;margin-top:8px}
+.stat{flex:1;background:#0d3040;border-radius:9px;text-align:center;padding:5px 2px}
+.stat b{display:block;font-size:19px;color:#ffe9a8}
+.stat span{font-size:10px;letter-spacing:1px;color:#a9d8cb;font-weight:800}
+.hpbar{height:13px;background:#3a1620;border-radius:7px;margin-top:9px;overflow:hidden;border:1px solid #0008}
+.hpbar i{display:block;height:100%;background:linear-gradient(90deg,#37e08b,#b8f26d)}
+#unit-card p{font-size:14.5px;line-height:1.35;margin-top:8px;color:#dff3ec}
+#forecast-card{min-height:104px;border-color:#8a6a2f}
+#forecast-card h3{font-size:13px;letter-spacing:2px;color:#ffd166}
+#forecast-card .big{font-size:24px;font-weight:900;color:#fff;margin:3px 0}
+#forecast-card p{font-size:14px;line-height:1.4;color:#e8f4ef}
+#actions{display:flex;gap:8px}
+button{flex:1;background:linear-gradient(#1d7a63,#115845);color:#fff;border:2px solid #57c79b;border-radius:11px;
+  font:800 15px Georgia,serif;padding:10px 4px;cursor:pointer}
+button:hover:not(:disabled){filter:brightness(1.18)}
+button:disabled{opacity:.38;cursor:default}
+button.armed{background:linear-gradient(#b8860b,#8a5d07);border-color:#ffe066}
+kbd{background:#0007;border-radius:4px;padding:1px 5px;font-size:11px}
+#legend{display:grid;grid-template-columns:1fr 1fr;gap:5px 8px;font-size:12.5px;color:#cfe9df}
+.sw{display:inline-block;width:15px;height:15px;border-radius:4px;margin-right:6px;vertical-align:-3px;border:1px solid #0009}
+.sw.roots{background:#2e7d43}.sw.stump{background:#b07a3f}.sw.mud{background:#6d4c2f}.sw.water{background:#1668a8}
+#log{flex:1;background:rgba(5,22,30,.9);border:2px solid #1d4d43;border-radius:14px;padding:9px 12px;
+  font-size:14px;line-height:1.5;overflow:hidden}
+#log div b{color:#ffe9a8}#log .bad{color:#ff9d9d}#log .good{color:#8ff0b3}
+#controls{font-size:12.5px;color:#9fc6ba;line-height:1.45;text-align:center}
+#overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(4,18,24,.45);border-radius:14px}
+#overlay.hidden{display:none}
+#overlay-card{background:linear-gradient(rgba(16,60,70,.96),rgba(8,34,46,.96));border:3px solid #ffe066;border-radius:20px;
+  padding:22px 36px;text-align:center;box-shadow:0 18px 50px #000;max-width:560px}
+#overlay-title{font-size:44px;color:#ffe9a8;letter-spacing:2px}
+#overlay-text{font-size:17px;margin:8px 0 16px;line-height:1.45}
+#overlay-btn{font-size:19px;padding:13px 34px}
