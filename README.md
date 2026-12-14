@@ -1,8 +1,8 @@
 # Rootward — Moonlit Mangrove Tactics
 
-![make.fun bounty](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)
-![rank](https://make.fun/badge/IqbalRebel21/musecloe-tactics-20261214/rank.svg)
-![reward](https://make.fun/badge/IqbalRebel21/musecloe-tactics-20261214/reward.svg)
+[![make.fun](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/IqbalRebel21/musecloe-tactics-20261214/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/IqbalRebel21/musecloe-tactics-20261214/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
 
 A complete, original turn-based tactics game in the browser: five wardens hold a
 moonlit mangrove boardwalk against the Brine Husks across **3 campaign maps**
